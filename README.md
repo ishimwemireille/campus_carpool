@@ -6,7 +6,6 @@ Students post the trips they are already making, and anyone heading the same way
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.13-0175C2?logo=dart&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material%203-1B6B4A)
 ![Platform](https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white)
 
 [Demo](#demo) · [Features](#features) · [Screenshots](#screenshots) · [Download](#download) · [How it is built](#how-it-is-built) · [Run it yourself](#run-it-yourself)
@@ -73,7 +72,7 @@ Android 5.0 or newer. Allow installing from unknown sources, then open the file.
 | `lib/services/` | `Store`, a `ChangeNotifier` holding every ride, booking and account. |
 | `lib/screens/` | One file per screen: sign in, the ride board, ride details, offer a ride, my trips, profile. |
 | `lib/widgets/` | `RideCard` and `EmptyState`, reused by every list. |
-| `lib/theme.dart` | One seed colour, from which Material 3 builds the palette. |
+| `lib/theme.dart` | One seed colour, from which the whole palette is built. |
 
 **State management.** `Store` extends `ChangeNotifier` and is the single source of truth. `main.dart` wraps the app in a `ListenableBuilder`, so a change in one tab is visible in the others without any screen keeping its own copy of the data.
 
