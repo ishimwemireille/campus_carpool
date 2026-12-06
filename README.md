@@ -37,10 +37,27 @@ A Flutter app that puts students who drive to campus in front of students who ne
 A full run through the app, from an empty install to a booked seat and a published ride.
 
 <p align="center">
-  <img src="demo.gif" width="280" alt="Campus Carpool walkthrough">
+  <a href="https://www.youtube.com/watch?v=AQT_VBF8XuE">
+    <img src="thumbnail.png" width="720" alt="Watch the Campus Carpool demo">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=AQT_VBF8XuE">
+    <img src="https://img.shields.io/badge/▶_WATCH_THE_DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube">
+  </a>
 </p>
 
 *The walkthrough covers creating a driver account, searching the board by route, opening a ride, booking two seats, publishing a ride of your own, and the My trips and Profile screens.*
+
+<details>
+<summary>Prefer not to leave the page? Watch it here</summary>
+
+<p align="center">
+  <img src="demo.gif" width="280" alt="Campus Carpool walkthrough">
+</p>
+
+</details>
 
 ## 📱 Download for Android
 
