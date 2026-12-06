@@ -9,7 +9,17 @@ Students post the trips they are already making, and anyone heading the same way
 ![Material 3](https://img.shields.io/badge/Material%203-1B6B4A)
 ![Platform](https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white)
 
-[Features](#features) · [Screenshots](#screenshots) · [Download](#download) · [How it is built](#how-it-is-built) · [Run it yourself](#run-it-yourself)
+[Demo](#demo) · [Features](#features) · [Screenshots](#screenshots) · [Download](#download) · [How it is built](#how-it-is-built) · [Run it yourself](#run-it-yourself)
+
+---
+
+## Demo
+
+<p align="center">
+  <img src="demo.gif" width="280" alt="Campus Carpool walkthrough">
+</p>
+
+One run through the app: create an account as a driver, browse the rides other students posted, open one and book two seats, publish a ride of your own, then check My trips and your profile.
 
 ---
 
