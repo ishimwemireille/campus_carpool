@@ -1,4 +1,4 @@
-/// A seat a passenger has taken on someone else's ride.
+/// A seat taken on someone else's ride.
 class Booking {
   Booking({
     required this.id,

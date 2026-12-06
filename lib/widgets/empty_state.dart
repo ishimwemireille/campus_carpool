@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Shown wherever a list has nothing in it, so no screen is ever blank.
+/// Placeholder for an empty list.
 class EmptyState extends StatelessWidget {
   const EmptyState({
     super.key,

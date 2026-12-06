@@ -1,4 +1,4 @@
-/// A person using Campus Carpool, either as a driver or as a passenger.
+/// A driver or a passenger.
 class AppUser {
   AppUser({
     required this.id,

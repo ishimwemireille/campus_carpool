@@ -25,8 +25,6 @@ class CampusCarpoolApp extends StatelessWidget {
       title: 'Campus Carpool',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
-      // Every screen below reads the same Store, and this rebuilds them all
-      // whenever it changes, so the tabs never disagree with each other.
       home: ListenableBuilder(
         listenable: store,
         builder: (context, _) => store.isSignedIn
@@ -37,7 +35,7 @@ class CampusCarpoolApp extends StatelessWidget {
   }
 }
 
-/// The three tabs a signed-in person moves between.
+/// Bottom tabs for a signed-in user.
 class RootTabs extends StatefulWidget {
   const RootTabs({super.key, required this.store});
 

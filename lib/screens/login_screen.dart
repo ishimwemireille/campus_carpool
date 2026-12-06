@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/store.dart';
 
-/// Sign in with an email, or create an account. One screen does both.
+/// Sign in, or create an account.
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key, required this.store});
 

@@ -6,7 +6,7 @@ import '../widgets/ride_card.dart';
 import 'offer_ride_screen.dart';
 import 'ride_details_screen.dart';
 
-/// The board of rides other people are offering, with a search on top.
+/// Board of available rides, with search.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key, required this.store});
 

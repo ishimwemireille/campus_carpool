@@ -1,5 +1,4 @@
-/// A ride a driver offers: where it leaves from, where it goes,
-/// when, how many seats are free and what a seat costs.
+/// A trip a driver has put on the board.
 class Ride {
   Ride({
     required this.id,

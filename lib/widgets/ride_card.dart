@@ -3,7 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../models/ride.dart';
 
-/// One ride, shown as a row in any list.
+/// A ride, as a row in a list.
 class RideCard extends StatelessWidget {
   const RideCard({super.key, required this.ride, this.trailing, this.onTap});
 

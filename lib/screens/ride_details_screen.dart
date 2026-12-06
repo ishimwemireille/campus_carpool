@@ -4,7 +4,7 @@ import 'package:intl/intl.dart';
 import '../models/ride.dart';
 import '../services/store.dart';
 
-/// Everything about one ride, and the button to take a seat on it.
+/// One ride in full, with the booking action.
 class RideDetailsScreen extends StatefulWidget {
   const RideDetailsScreen({super.key, required this.store, required this.ride});
 

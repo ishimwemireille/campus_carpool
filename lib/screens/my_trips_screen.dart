@@ -5,7 +5,7 @@ import '../widgets/empty_state.dart';
 import '../widgets/ride_card.dart';
 import 'ride_details_screen.dart';
 
-/// Two tabs: the rides you drive, and the rides you ride on.
+/// Rides I drive, and rides I ride on.
 class MyTripsScreen extends StatelessWidget {
   const MyTripsScreen({super.key, required this.store});
 

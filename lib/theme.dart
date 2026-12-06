@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// One seed colour makes the whole palette, so every screen matches.
+/// Seed colour for the whole palette.
 const seed = Color(0xFF1B6B4A);
 
 ThemeData buildTheme() {

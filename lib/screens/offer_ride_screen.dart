@@ -3,7 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../services/store.dart';
 
-/// A driver fills this in to put a ride on the board.
+/// Form a driver fills in to publish a ride.
 class OfferRideScreen extends StatefulWidget {
   const OfferRideScreen({super.key, required this.store});
 

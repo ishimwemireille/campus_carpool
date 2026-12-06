@@ -7,11 +7,8 @@ import '../models/app_user.dart';
 import '../models/booking.dart';
 import '../models/ride.dart';
 
-/// Holds every ride, booking and account, and saves them on the phone.
-///
-/// This is the only place that talks to storage. Screens listen to it and
-/// rebuild when it calls [notifyListeners], so no screen keeps its own copy
-/// of the data.
+/// In-app database: every ride, booking and account, persisted on the phone.
+/// Screens listen to it rather than keeping their own copies.
 class Store extends ChangeNotifier {
   static const _usersKey = 'users';
   static const _ridesKey = 'rides';
@@ -28,8 +25,7 @@ class Store extends ChangeNotifier {
   AppUser? get currentUser => _currentUser;
   bool get isSignedIn => _currentUser != null;
 
-  /// Rides that have not left yet and still have a free seat,
-  /// soonest first, excluding the ones you are driving yourself.
+  /// Upcoming rides with a free seat, soonest first. Excludes my own.
   List<Ride> get openRides {
     final list = _rides
         .where((r) => !r.hasLeft && !r.isFull && r.driverId != _currentUser?.id)
@@ -38,14 +34,14 @@ class Store extends ChangeNotifier {
     return list;
   }
 
-  /// Rides the signed-in driver is offering, soonest first.
+  /// Rides I am driving, soonest first.
   List<Ride> get myOfferedRides {
     final list = _rides.where((r) => r.driverId == _currentUser?.id).toList();
     list.sort((a, b) => a.departure.compareTo(b.departure));
     return list;
   }
 
-  /// Rides the signed-in passenger has booked a seat on.
+  /// Rides I hold a seat on.
   List<Ride> get myBookedRides {
     final ids = _bookings
         .where((b) => b.passengerId == _currentUser?.id)
@@ -125,7 +121,7 @@ class Store extends ChangeNotifier {
 
   // ---------------------------------------------------------------- accounts
 
-  /// Creates an account. Returns an error message, or null when it worked.
+  /// Returns an error message, or null on success.
   Future<String?> signUp({
     required String name,
     required String email,
@@ -152,7 +148,7 @@ class Store extends ChangeNotifier {
     return null;
   }
 
-  /// Signs in by email. Returns an error message, or null when it worked.
+  /// Returns an error message, or null on success.
   Future<String?> signIn(String email) async {
     for (final u in _users) {
       if (u.email.toLowerCase() == email.toLowerCase().trim()) {
@@ -208,7 +204,7 @@ class Store extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Books [seats] places. Returns an error message, or null when it worked.
+  /// Returns an error message, or null on success.
   Future<String?> bookSeat(Ride ride, int seats) async {
     if (ride.hasLeft) return 'That ride has already left.';
     if (seats > ride.seatsFree) {
@@ -247,7 +243,7 @@ class Store extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Rides matching a search. Empty fields match everything.
+  /// Empty fields match everything.
   List<Ride> search({String from = '', String to = ''}) {
     final f = from.trim().toLowerCase();
     final t = to.trim().toLowerCase();
@@ -258,7 +254,7 @@ class Store extends ChangeNotifier {
     }).toList();
   }
 
-  /// Three rides from other drivers so a new phone is not empty on day one.
+  /// Sample rides so a fresh install is not empty.
   Future<void> _seedExampleRides() async {
     final now = DateTime.now();
     DateTime at(int addDays, int hour, int minute) =>

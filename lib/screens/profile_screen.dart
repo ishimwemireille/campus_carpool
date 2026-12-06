@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/store.dart';
 
-/// Who is signed in, a count of their trips, and the way out.
+/// The signed-in account, trip counts and sign out.
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key, required this.store});
 
